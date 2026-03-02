@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Diary 💕</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.heart-bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+}
+.heart {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: pink;
+  transform: rotate(45deg);
+  animation: float 10s infinite linear;
+}
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: pink;
+  border-radius: 50%;
+}
+.heart::before { top: -7px; left: 0; }
+.heart::after { left: -7px; top: 0; }
+
+@keyframes float {
+  from { transform: translateY(100vh) rotate(45deg); }
+  to { transform: translateY(-10vh) rotate(45deg); }
+}
+
+.diary-container {
+  position: relative;
+  width: auto;
+  max-width: 450px;
+  height: 85;
+  background: #fdf6ec;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  overflow: hidden;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+
+}
+
+
+.page {
+  display: none;
+  height: 60%;
+  padding: 20px;
+  box-sizing: border-box;
+  background: repeating-linear-gradient(
+    white,
+    white 20px,
+    #f3e6d9 29px
+  );
+}
+
+.page.active {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.cover {
+  background: linear-gradient(145deg, #ff9a9e, #fad0c4);
+  color: white;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  display: none;
+  font-size: 22px;
+  font-weight: bold;
+}
+.cover.active {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.content {
+  display: flex;
+  gap: 15px;
+}
+
+.left-side, .right-side {
+  width: 50%;
+}
+
+
+.slider-box {
+  width: 100%;
+  height: 350px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+}
+
+
+.big-image {
+  width: 110%;
+}
+
+
+.controls {
+  text-align: center;
+  padding: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  background: #ff758c;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 0 5px;
+}
+button:hover {
+  background: #ff5e7e;
+}
+
+.last-page .left-side {
+  width: 290%;
+  left: 100px;
+}
+
+.last-page .right-side {
+  width: 150px;
+}
+.left-side (50%) | .right-side (50%)
+
+</style>
+</head>
+<body>
+
+  
+
+<div class="heart-bg">
+  <div class="heart" style="left:10%; animation-duration:8s;"></div>
+  <div class="heart" style="left:30%; animation-duration:12s;"></div>
+  <div class="heart" style="left:60%; animation-duration:10s;"></div>
+  <div class="heart" style="left:80%; animation-duration:14s;"></div>
+</div>
+
+<div class="diary-container">
+
+
+<div class="page cover active">
+  <h1>Our Inner Circle 💖</h1>
+  <p>A book of memories</p>
+</div>
+
+<div class="page">
+  <div class="content">
+    <div class="left-side">
+      <div class="slider-box" style="background-image:url('image1.jpg');"></div>
+    </div>
+    <div class="right-side">
+      <h3>Lazy Legend 😎</h3>
+      <p>You say “I’ll do it tomorrow” like it’s a life motto. Respect 😂</p>
+      <p>“You don’t need GPS in life… because you’re already lost.”</p>
+      <p>“You’re 50% attitude, 50% nonsense, 100% entertainment.”</p>
+      <p>“You’re not useless… you’re just limited edition — nobody understands your features.”</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page">
+  <div class="content">
+    <div class="left-side">
+      <div class="slider-box" style="background-image:url('image2.jpg');"></div>
+    </div>
+    <div class="right-side">
+      <h3>Drama Queen 🎭</h3>
+      <p>If overreacting was Olympic sport, you’d win gold.</p>
+      <p>“You don’t need a filter… your attitude already has 100 layers.”</p>
+      <p>“You don’t need a villain in your story… you audition daily.”</p>
+      <p>“You’re not dramatic… you just deserve background music.”</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page">
+  <div class="content">
+    <div class="left-side">
+      <div class="slider-box" style="background-image:url('image3.jpg');"></div>
+    </div>
+    <div class="right-side">
+      <h3>Savage Soul 😇</h3>
+      <p>Soft voice. Dangerous mind. We are scared respectfully.</p>
+      <p>“You don’t argue, you just talk louder until people surrender.”</p>
+      <p>“You don’t overreact… you just react with special effects.”</p>
+      <p></p>“You’re sweet… until someone touches your food.”</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page">
+  <div class="content">
+    <div class="left-side">
+      <div class="slider-box" style="background-image:url('image4.jpg');"></div>
+    </div>
+    <div class="right-side">
+      <h3>Mr.Morning Star 😎</h3>
+      <p>“I start 10 things… finish 2… and stress about the other 8.”.</p>
+      <p>I act strong but secretly need appreciation 24/7.”
+        ummmm Yeahh!😅
+      </p>
+    </div>
+  </div>
+</div>
+
+
+<div class="page last-page">
+  <div class="content">
+    <div class="left-side">
+      <div class="slider-box big-image" style="background-image:url('image5.jpg');"></div>
+      <p><center><b>"BEST DAYS ARE WITH YOU!!"</b></center></p>
+    </div>
+    <div class="right-side">
+     
+    </div>
+  </div>
+</div>
+
+
+<div class="page cover">
+  <h1>The End 💌</h1>
+  <p>Forever Friends 💖</p>
+</div>
+
+
+<div class="controls">
+  <button onclick="prevPage()">Prev</button>
+  <button onclick="nextPage()">Next</button>
+</div>
+
+</div>
+
+<script>
+const pages = document.querySelectorAll(".page");
+let current = 0;
+
+function showPage(index) {
+  pages.forEach(p => p.classList.remove("active"));
+  pages[index].classList.add("active");
+}
+
+function nextPage() {
+  if (current < pages.length - 1) {
+    current++;
+    showPage(current);
+  }
+}
+
+function prevPage() {
+  if (current > 0) {
+    current--;
+    showPage(current);
+  }
+}
+</script>
+
+</body>
+</html>
